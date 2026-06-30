@@ -4,7 +4,9 @@ English | [简体中文](./README.zh.md)
 
 A practical skill for long-running AI agent work: contracts, disk-backed state, role separation, verification traces, restart criteria, subjective scoring, and cleanup.
 
-This repository packages the workflow as a Claude Code plugin, a standalone skill, a `CLAUDE.md` project instruction file, and a Cursor project rule.
+Inspired by Andrej Karpathy's public notes on agents that run for long stretches, this package turns the loop idea into a reusable workflow for Codex, Claude Code, Cursor, and other coding agents.
+
+This repository packages the workflow as a Codex/OpenAI skill, an `AGENTS.md` project instruction file, a Claude Code plugin, a `CLAUDE.md` project instruction file, and a Cursor project rule.
 
 ## Why This Exists
 
@@ -26,6 +28,8 @@ The goal is not a longer prompt. The goal is a shorter, repeatable loop that can
 agent-loop-skill/
 ├── README.md
 ├── README.zh.md
+├── AGENTS.md
+├── CODEX.md
 ├── CLAUDE.md
 ├── CURSOR.md
 ├── EXAMPLES.md
@@ -51,7 +55,24 @@ agent-loop-skill/
 
 ## Install
 
-### Option A: Claude Code Plugin
+### Option A: Codex / OpenAI Skill
+
+Copy the skill folder into your local Codex skills directory:
+
+```bash
+mkdir -p ~/.codex/skills
+cp -R skills/agent-loop-skill ~/.codex/skills/agent-loop-skill
+```
+
+For a single project, you can also use `AGENTS.md` directly:
+
+```bash
+curl -o AGENTS.md https://raw.githubusercontent.com/dososo/agent-loop-skill/main/AGENTS.md
+```
+
+See [CODEX.md](./CODEX.md) for Codex-specific usage.
+
+### Option B: Claude Code Plugin
 
 From Claude Code:
 
@@ -60,7 +81,7 @@ From Claude Code:
 /plugin install agent-loop-skill@agent-loop-skill
 ```
 
-### Option B: CLAUDE.md Per Project
+### Option C: CLAUDE.md Per Project
 
 New project:
 
@@ -73,14 +94,6 @@ Existing project:
 ```bash
 printf "\n" >> CLAUDE.md
 curl https://raw.githubusercontent.com/dososo/agent-loop-skill/main/CLAUDE.md >> CLAUDE.md
-```
-
-### Option C: Standalone Skill
-
-Copy the skill folder into your local skills directory:
-
-```bash
-cp -R skills/agent-loop-skill ~/.codex/skills/agent-loop-skill
 ```
 
 ### Option D: Cursor Rule
@@ -155,7 +168,7 @@ Use the agent-loop-skill for this project. Write the contract first, store state
 
 ## Source Note
 
-This is an independent implementation of loop-based agent workflow ideas inspired by a field-notes style image titled "LOOPS.md: Field Notes on Agents That Run for Days." It paraphrases and operationalizes the ideas; it does not reproduce the source text. See [docs/source-note.md](./docs/source-note.md).
+This is an independent implementation of loop-based agent workflow ideas inspired by Andrej Karpathy's public notes on long-running agents. See [docs/source-note.md](./docs/source-note.md).
 
 ## License
 

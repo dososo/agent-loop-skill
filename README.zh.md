@@ -4,7 +4,9 @@
 
 一个面向长程 AI Agent 工作的 Skill：合约、落盘状态、角色分离、验证 trace、重启条件、主观评分和交付前清理。
 
-这个仓库把同一套工作流打包成 Claude Code 插件、独立 Skill、`CLAUDE.md` 项目级指令和 Cursor 项目规则。
+灵感来自 Andrej Karpathy 关于长程 Agent 的公开笔记，这个包把 loop 思路整理成 Codex、Claude Code、Cursor 和其他编码 Agent 都能直接使用的工作流。
+
+这个仓库把同一套工作流打包成 Codex/OpenAI Skill、`AGENTS.md` 项目级指令、Claude Code 插件、`CLAUDE.md` 项目级指令和 Cursor 项目规则。
 
 ## 它解决什么问题
 
@@ -26,6 +28,8 @@
 agent-loop-skill/
 ├── README.md
 ├── README.zh.md
+├── AGENTS.md
+├── CODEX.md
 ├── CLAUDE.md
 ├── CURSOR.md
 ├── EXAMPLES.md
@@ -51,7 +55,24 @@ agent-loop-skill/
 
 ## 安装
 
-### 方式 A：Claude Code 插件
+### 方式 A：Codex / OpenAI Skill
+
+复制 skill 目录到本地 Codex skills 目录：
+
+```bash
+mkdir -p ~/.codex/skills
+cp -R skills/agent-loop-skill ~/.codex/skills/agent-loop-skill
+```
+
+如果只想在单个项目里使用，也可以直接使用 `AGENTS.md`：
+
+```bash
+curl -o AGENTS.md https://raw.githubusercontent.com/dososo/agent-loop-skill/main/AGENTS.md
+```
+
+Codex 专用说明见 [CODEX.md](./CODEX.md)。
+
+### 方式 B：Claude Code 插件
 
 在 Claude Code 中执行：
 
@@ -60,7 +81,7 @@ agent-loop-skill/
 /plugin install agent-loop-skill@agent-loop-skill
 ```
 
-### 方式 B：作为项目级 CLAUDE.md
+### 方式 C：作为项目级 CLAUDE.md
 
 新项目：
 
@@ -73,14 +94,6 @@ curl -o CLAUDE.md https://raw.githubusercontent.com/dososo/agent-loop-skill/main
 ```bash
 printf "\n" >> CLAUDE.md
 curl https://raw.githubusercontent.com/dososo/agent-loop-skill/main/CLAUDE.md >> CLAUDE.md
-```
-
-### 方式 C：作为独立 Skill
-
-复制 skill 目录：
-
-```bash
-cp -R skills/agent-loop-skill ~/.codex/skills/agent-loop-skill
 ```
 
 ### 方式 D：作为 Cursor 规则
@@ -161,7 +174,7 @@ Use the agent-loop-skill for this project. Write the contract first, store state
 
 ## 来源说明
 
-这是一个独立实现，灵感来自题为 "LOOPS.md: Field Notes on Agents That Run for Days" 的 field-notes 风格图片。仓库做的是转述和工程化，不复刻原文。见 [docs/source-note.md](./docs/source-note.md)。
+这是一个独立实现，灵感来自 Andrej Karpathy 关于长程 Agent 的公开笔记。见 [docs/source-note.md](./docs/source-note.md)。
 
 ## 许可
 

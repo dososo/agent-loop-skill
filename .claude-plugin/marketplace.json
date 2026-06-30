@@ -5,14 +5,14 @@
     "name": "dososo"
   },
   "metadata": {
-    "description": "A long-running agent workflow skill: contracts, disk state, role separation, verification traces, restart criteria, scoring, and cleanup.",
+    "description": "A long-running workflow skill for Codex, Claude Code, Cursor, and coding agents: contracts, disk state, traces, restarts, scoring, and cleanup.",
     "version": "1.0.0"
   },
   "plugins": [
     {
       "name": "agent-loop-skill",
       "source": "./",
-      "description": "A workflow skill for long-running AI agent tasks with contracts, disk-backed state, role separation, verification traces, restarts, subjective scoring, and cleanup.",
+      "description": "A workflow skill for long-running Codex, Claude Code, Cursor, and AI agent tasks with contracts, disk-backed state, role separation, verification traces, restarts, subjective scoring, and cleanup.",
       "version": "1.0.0",
       "author": {
         "name": "dososo"

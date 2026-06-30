@@ -1,5 +1,11 @@
 # Examples
 
+## Codex Project
+
+```text
+Use agent-loop-skill in Codex for this project. Create .agent-loop/contract.md first, track progress and logs on disk, separate Planner/Generator/Evaluator, verify each round with traces, and restart if one acceptance item fails twice.
+```
+
 ## Coding Task
 
 ```text
