@@ -1,0 +1,34 @@
+{
+  "name": "agent-loop-skill",
+  "id": "agent-loop-skill",
+  "owner": {
+    "name": "dososo"
+  },
+  "metadata": {
+    "description": "A long-running agent workflow skill: contracts, disk state, role separation, verification traces, restart criteria, scoring, and cleanup.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "agent-loop-skill",
+      "source": "./",
+      "description": "A workflow skill for long-running AI agent tasks with contracts, disk-backed state, role separation, verification traces, restarts, subjective scoring, and cleanup.",
+      "version": "1.0.0",
+      "author": {
+        "name": "dososo"
+      },
+      "keywords": [
+        "agent",
+        "loop",
+        "workflow",
+        "skill",
+        "verification",
+        "long-running",
+        "claude-code",
+        "codex",
+        "cursor"
+      ],
+      "category": "workflow"
+    }
+  ]
+}

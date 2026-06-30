@@ -1,0 +1,11 @@
+{
+  "task": "",
+  "phase": "planning",
+  "round": 0,
+  "role": "Planner",
+  "current_bottleneck": "",
+  "acceptance_status": [],
+  "last_verified_at": "",
+  "restart_count": 0,
+  "next_action": ""
+}

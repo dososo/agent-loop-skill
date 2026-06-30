@@ -1,0 +1,23 @@
+{
+  "name": "agent-loop-skill",
+  "description": "A workflow skill for long-running AI agent tasks with contracts, disk-backed state, role separation, verification traces, restarts, subjective scoring, and cleanup.",
+  "version": "1.0.0",
+  "author": {
+    "name": "dososo"
+  },
+  "license": "MIT",
+  "keywords": [
+    "agent",
+    "loop",
+    "workflow",
+    "skill",
+    "verification",
+    "long-running",
+    "claude-code",
+    "codex",
+    "cursor"
+  ],
+  "skills": [
+    "./skills/agent-loop-skill"
+  ]
+}

@@ -1,0 +1,5 @@
+.DS_Store
+node_modules/
+.agent-loop/traces/*.log
+.agent-loop/traces/*.tmp
+tasks/
